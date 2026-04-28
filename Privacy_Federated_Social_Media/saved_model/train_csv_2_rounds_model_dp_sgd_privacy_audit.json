@@ -1,0 +1,12 @@
+{
+  "model_path": "saved_model/train_csv_2_rounds_model.keras",
+  "training_completed": "2026-03-28T13:55:59.730219",
+  "total_rounds": 0,
+  "dp_mechanism": "DP-SGD with tensorflow-privacy",
+  "client_privacy_reports": {},
+  "privacy_audit_log": [],
+  "aggregation_statistics": [],
+  "privacy_guarantee_summary": {
+    "dp_applied": false
+  }
+}

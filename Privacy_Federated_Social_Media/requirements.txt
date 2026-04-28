@@ -1,0 +1,12 @@
+tensorflow
+tensorflow-privacy
+numpy
+fastapi
+uvicorn
+slowapi
+pyjwt
+cryptography
+scikit-learn
+matplotlib
+seaborn
+pyyaml

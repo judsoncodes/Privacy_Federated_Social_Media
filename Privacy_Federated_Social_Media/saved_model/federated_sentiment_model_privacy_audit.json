@@ -1,0 +1,967 @@
+{
+  "model_path": "saved_model/federated_sentiment_model.keras",
+  "training_completed": "2026-03-25T22:00:07.229308",
+  "total_rounds": 15,
+  "final_privacy_budgets": {
+    "1": {
+      "epsilon_spent": 2.9999999999999996,
+      "epsilon_remaining": 4.440892098500626e-16,
+      "privacy_ratio": 0.9999999999999999,
+      "last_updated": "2026-03-25T21:47:57.177924"
+    },
+    "2": {
+      "epsilon_spent": 2.9999999999999996,
+      "epsilon_remaining": 4.440892098500626e-16,
+      "privacy_ratio": 0.9999999999999999,
+      "last_updated": "2026-03-25T21:47:57.177947"
+    },
+    "3": {
+      "epsilon_spent": 2.9999999999999996,
+      "epsilon_remaining": 4.440892098500626e-16,
+      "privacy_ratio": 0.9999999999999999,
+      "last_updated": "2026-03-25T21:47:57.177954"
+    },
+    "4": {
+      "epsilon_spent": 2.9999999999999996,
+      "epsilon_remaining": 4.440892098500626e-16,
+      "privacy_ratio": 0.9999999999999999,
+      "last_updated": "2026-03-25T21:47:57.177961"
+    },
+    "5": {
+      "epsilon_spent": 2.9999999999999996,
+      "epsilon_remaining": 4.440892098500626e-16,
+      "privacy_ratio": 0.9999999999999999,
+      "last_updated": "2026-03-25T21:47:57.177968"
+    }
+  },
+  "privacy_audit_log": [
+    {
+      "round": 1,
+      "timestamp": "2026-03-25T21:25:23.536436",
+      "clients_participated": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "privacy_budgets": {
+        "1": {
+          "epsilon_spent": 0.3,
+          "epsilon_remaining": 2.7,
+          "privacy_ratio": 0.09999999999999999,
+          "last_updated": "2026-03-25T21:25:23.518793"
+        },
+        "2": {
+          "epsilon_spent": 0.3,
+          "epsilon_remaining": 2.7,
+          "privacy_ratio": 0.09999999999999999,
+          "last_updated": "2026-03-25T21:25:23.518810"
+        },
+        "3": {
+          "epsilon_spent": 0.3,
+          "epsilon_remaining": 2.7,
+          "privacy_ratio": 0.09999999999999999,
+          "last_updated": "2026-03-25T21:25:23.518815"
+        },
+        "4": {
+          "epsilon_spent": 0.3,
+          "epsilon_remaining": 2.7,
+          "privacy_ratio": 0.09999999999999999,
+          "last_updated": "2026-03-25T21:25:23.518819"
+        },
+        "5": {
+          "epsilon_spent": 0.3,
+          "epsilon_remaining": 2.7,
+          "privacy_ratio": 0.09999999999999999,
+          "last_updated": "2026-03-25T21:25:23.518822"
+        }
+      },
+      "privacy_analysis": {
+        "privacy_protected": true,
+        "total_dp_clients": 5,
+        "avg_privacy_spent": 0.3,
+        "max_privacy_spent": 0.3,
+        "min_privacy_spent": 0.3,
+        "avg_privacy_ratio": 0.09999999999999999,
+        "clients_at_risk": 0,
+        "privacy_budget_exhausted": false
+      }
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-03-25T21:27:26.174923",
+      "clients_participated": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "privacy_budgets": {
+        "1": {
+          "epsilon_spent": 0.6,
+          "epsilon_remaining": 2.4,
+          "privacy_ratio": 0.19999999999999998,
+          "last_updated": "2026-03-25T21:27:26.155899"
+        },
+        "2": {
+          "epsilon_spent": 0.6,
+          "epsilon_remaining": 2.4,
+          "privacy_ratio": 0.19999999999999998,
+          "last_updated": "2026-03-25T21:27:26.155920"
+        },
+        "3": {
+          "epsilon_spent": 0.6,
+          "epsilon_remaining": 2.4,
+          "privacy_ratio": 0.19999999999999998,
+          "last_updated": "2026-03-25T21:27:26.155926"
+        },
+        "4": {
+          "epsilon_spent": 0.6,
+          "epsilon_remaining": 2.4,
+          "privacy_ratio": 0.19999999999999998,
+          "last_updated": "2026-03-25T21:27:26.155932"
+        },
+        "5": {
+          "epsilon_spent": 0.6,
+          "epsilon_remaining": 2.4,
+          "privacy_ratio": 0.19999999999999998,
+          "last_updated": "2026-03-25T21:27:26.155937"
+        }
+      },
+      "privacy_analysis": {
+        "privacy_protected": true,
+        "total_dp_clients": 5,
+        "avg_privacy_spent": 0.6,
+        "max_privacy_spent": 0.6,
+        "min_privacy_spent": 0.6,
+        "avg_privacy_ratio": 0.19999999999999998,
+        "clients_at_risk": 0,
+        "privacy_budget_exhausted": false
+      }
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-25T21:29:47.372846",
+      "clients_participated": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "privacy_budgets": {
+        "1": {
+          "epsilon_spent": 0.8999999999999999,
+          "epsilon_remaining": 2.1,
+          "privacy_ratio": 0.3,
+          "last_updated": "2026-03-25T21:29:47.351220"
+        },
+        "2": {
+          "epsilon_spent": 0.8999999999999999,
+          "epsilon_remaining": 2.1,
+          "privacy_ratio": 0.3,
+          "last_updated": "2026-03-25T21:29:47.351238"
+        },
+        "3": {
+          "epsilon_spent": 0.8999999999999999,
+          "epsilon_remaining": 2.1,
+          "privacy_ratio": 0.3,
+          "last_updated": "2026-03-25T21:29:47.351244"
+        },
+        "4": {
+          "epsilon_spent": 0.8999999999999999,
+          "epsilon_remaining": 2.1,
+          "privacy_ratio": 0.3,
+          "last_updated": "2026-03-25T21:29:47.351249"
+        },
+        "5": {
+          "epsilon_spent": 0.8999999999999999,
+          "epsilon_remaining": 2.1,
+          "privacy_ratio": 0.3,
+          "last_updated": "2026-03-25T21:29:47.351254"
+        }
+      },
+      "privacy_analysis": {
+        "privacy_protected": true,
+        "total_dp_clients": 5,
+        "avg_privacy_spent": 0.9,
+        "max_privacy_spent": 0.8999999999999999,
+        "min_privacy_spent": 0.8999999999999999,
+        "avg_privacy_ratio": 0.3,
+        "clients_at_risk": 0,
+        "privacy_budget_exhausted": false
+      }
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-03-25T21:32:43.404352",
+      "clients_participated": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "privacy_budgets": {
+        "1": {
+          "epsilon_spent": 1.2,
+          "epsilon_remaining": 1.8,
+          "privacy_ratio": 0.39999999999999997,
+          "last_updated": "2026-03-25T21:32:43.375943"
+        },
+        "2": {
+          "epsilon_spent": 1.2,
+          "epsilon_remaining": 1.8,
+          "privacy_ratio": 0.39999999999999997,
+          "last_updated": "2026-03-25T21:32:43.375972"
+        },
+        "3": {
+          "epsilon_spent": 1.2,
+          "epsilon_remaining": 1.8,
+          "privacy_ratio": 0.39999999999999997,
+          "last_updated": "2026-03-25T21:32:43.375982"
+        },
+        "4": {
+          "epsilon_spent": 1.2,
+          "epsilon_remaining": 1.8,
+          "privacy_ratio": 0.39999999999999997,
+          "last_updated": "2026-03-25T21:32:43.375992"
+        },
+        "5": {
+          "epsilon_spent": 1.2,
+          "epsilon_remaining": 1.8,
+          "privacy_ratio": 0.39999999999999997,
+          "last_updated": "2026-03-25T21:32:43.376000"
+        }
+      },
+      "privacy_analysis": {
+        "privacy_protected": true,
+        "total_dp_clients": 5,
+        "avg_privacy_spent": 1.2,
+        "max_privacy_spent": 1.2,
+        "min_privacy_spent": 1.2,
+        "avg_privacy_ratio": 0.39999999999999997,
+        "clients_at_risk": 0,
+        "privacy_budget_exhausted": false
+      }
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-03-25T21:35:27.289482",
+      "clients_participated": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "privacy_budgets": {
+        "1": {
+          "epsilon_spent": 1.5,
+          "epsilon_remaining": 1.5,
+          "privacy_ratio": 0.5,
+          "last_updated": "2026-03-25T21:35:27.267026"
+        },
+        "2": {
+          "epsilon_spent": 1.5,
+          "epsilon_remaining": 1.5,
+          "privacy_ratio": 0.5,
+          "last_updated": "2026-03-25T21:35:27.267060"
+        },
+        "3": {
+          "epsilon_spent": 1.5,
+          "epsilon_remaining": 1.5,
+          "privacy_ratio": 0.5,
+          "last_updated": "2026-03-25T21:35:27.267069"
+        },
+        "4": {
+          "epsilon_spent": 1.5,
+          "epsilon_remaining": 1.5,
+          "privacy_ratio": 0.5,
+          "last_updated": "2026-03-25T21:35:27.267079"
+        },
+        "5": {
+          "epsilon_spent": 1.5,
+          "epsilon_remaining": 1.5,
+          "privacy_ratio": 0.5,
+          "last_updated": "2026-03-25T21:35:27.267086"
+        }
+      },
+      "privacy_analysis": {
+        "privacy_protected": true,
+        "total_dp_clients": 5,
+        "avg_privacy_spent": 1.5,
+        "max_privacy_spent": 1.5,
+        "min_privacy_spent": 1.5,
+        "avg_privacy_ratio": 0.5,
+        "clients_at_risk": 0,
+        "privacy_budget_exhausted": false
+      }
+    },
+    {
+      "round": 6,
+      "timestamp": "2026-03-25T21:38:12.338185",
+      "clients_participated": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "privacy_budgets": {
+        "1": {
+          "epsilon_spent": 1.8,
+          "epsilon_remaining": 1.2,
+          "privacy_ratio": 0.6,
+          "last_updated": "2026-03-25T21:38:12.317233"
+        },
+        "2": {
+          "epsilon_spent": 1.8,
+          "epsilon_remaining": 1.2,
+          "privacy_ratio": 0.6,
+          "last_updated": "2026-03-25T21:38:12.317252"
+        },
+        "3": {
+          "epsilon_spent": 1.8,
+          "epsilon_remaining": 1.2,
+          "privacy_ratio": 0.6,
+          "last_updated": "2026-03-25T21:38:12.317257"
+        },
+        "4": {
+          "epsilon_spent": 1.8,
+          "epsilon_remaining": 1.2,
+          "privacy_ratio": 0.6,
+          "last_updated": "2026-03-25T21:38:12.317262"
+        },
+        "5": {
+          "epsilon_spent": 1.8,
+          "epsilon_remaining": 1.2,
+          "privacy_ratio": 0.6,
+          "last_updated": "2026-03-25T21:38:12.317266"
+        }
+      },
+      "privacy_analysis": {
+        "privacy_protected": true,
+        "total_dp_clients": 5,
+        "avg_privacy_spent": 1.8,
+        "max_privacy_spent": 1.8,
+        "min_privacy_spent": 1.8,
+        "avg_privacy_ratio": 0.6,
+        "clients_at_risk": 0,
+        "privacy_budget_exhausted": false
+      }
+    },
+    {
+      "round": 7,
+      "timestamp": "2026-03-25T21:40:42.026440",
+      "clients_participated": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "privacy_budgets": {
+        "1": {
+          "epsilon_spent": 2.1,
+          "epsilon_remaining": 0.8999999999999999,
+          "privacy_ratio": 0.7000000000000001,
+          "last_updated": "2026-03-25T21:40:41.988876"
+        },
+        "2": {
+          "epsilon_spent": 2.1,
+          "epsilon_remaining": 0.8999999999999999,
+          "privacy_ratio": 0.7000000000000001,
+          "last_updated": "2026-03-25T21:40:41.988896"
+        },
+        "3": {
+          "epsilon_spent": 2.1,
+          "epsilon_remaining": 0.8999999999999999,
+          "privacy_ratio": 0.7000000000000001,
+          "last_updated": "2026-03-25T21:40:41.988902"
+        },
+        "4": {
+          "epsilon_spent": 2.1,
+          "epsilon_remaining": 0.8999999999999999,
+          "privacy_ratio": 0.7000000000000001,
+          "last_updated": "2026-03-25T21:40:41.988907"
+        },
+        "5": {
+          "epsilon_spent": 2.1,
+          "epsilon_remaining": 0.8999999999999999,
+          "privacy_ratio": 0.7000000000000001,
+          "last_updated": "2026-03-25T21:40:41.988912"
+        }
+      },
+      "privacy_analysis": {
+        "privacy_protected": true,
+        "total_dp_clients": 5,
+        "avg_privacy_spent": 2.1,
+        "max_privacy_spent": 2.1,
+        "min_privacy_spent": 2.1,
+        "avg_privacy_ratio": 0.7000000000000001,
+        "clients_at_risk": 0,
+        "privacy_budget_exhausted": false
+      }
+    },
+    {
+      "round": 8,
+      "timestamp": "2026-03-25T21:43:14.013900",
+      "clients_participated": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "privacy_budgets": {
+        "1": {
+          "epsilon_spent": 2.4,
+          "epsilon_remaining": 0.6000000000000001,
+          "privacy_ratio": 0.7999999999999999,
+          "last_updated": "2026-03-25T21:43:13.963730"
+        },
+        "2": {
+          "epsilon_spent": 2.4,
+          "epsilon_remaining": 0.6000000000000001,
+          "privacy_ratio": 0.7999999999999999,
+          "last_updated": "2026-03-25T21:43:13.963754"
+        },
+        "3": {
+          "epsilon_spent": 2.4,
+          "epsilon_remaining": 0.6000000000000001,
+          "privacy_ratio": 0.7999999999999999,
+          "last_updated": "2026-03-25T21:43:13.963763"
+        },
+        "4": {
+          "epsilon_spent": 2.4,
+          "epsilon_remaining": 0.6000000000000001,
+          "privacy_ratio": 0.7999999999999999,
+          "last_updated": "2026-03-25T21:43:13.963770"
+        },
+        "5": {
+          "epsilon_spent": 2.4,
+          "epsilon_remaining": 0.6000000000000001,
+          "privacy_ratio": 0.7999999999999999,
+          "last_updated": "2026-03-25T21:43:13.963777"
+        }
+      },
+      "privacy_analysis": {
+        "privacy_protected": true,
+        "total_dp_clients": 5,
+        "avg_privacy_spent": 2.4,
+        "max_privacy_spent": 2.4,
+        "min_privacy_spent": 2.4,
+        "avg_privacy_ratio": 0.7999999999999999,
+        "clients_at_risk": 0,
+        "privacy_budget_exhausted": false
+      }
+    },
+    {
+      "round": 9,
+      "timestamp": "2026-03-25T21:45:35.779060",
+      "clients_participated": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "privacy_budgets": {
+        "1": {
+          "epsilon_spent": 2.6999999999999997,
+          "epsilon_remaining": 0.30000000000000027,
+          "privacy_ratio": 0.8999999999999999,
+          "last_updated": "2026-03-25T21:45:35.754045"
+        },
+        "2": {
+          "epsilon_spent": 2.6999999999999997,
+          "epsilon_remaining": 0.30000000000000027,
+          "privacy_ratio": 0.8999999999999999,
+          "last_updated": "2026-03-25T21:45:35.754062"
+        },
+        "3": {
+          "epsilon_spent": 2.6999999999999997,
+          "epsilon_remaining": 0.30000000000000027,
+          "privacy_ratio": 0.8999999999999999,
+          "last_updated": "2026-03-25T21:45:35.754067"
+        },
+        "4": {
+          "epsilon_spent": 2.6999999999999997,
+          "epsilon_remaining": 0.30000000000000027,
+          "privacy_ratio": 0.8999999999999999,
+          "last_updated": "2026-03-25T21:45:35.754071"
+        },
+        "5": {
+          "epsilon_spent": 2.6999999999999997,
+          "epsilon_remaining": 0.30000000000000027,
+          "privacy_ratio": 0.8999999999999999,
+          "last_updated": "2026-03-25T21:45:35.754075"
+        }
+      },
+      "privacy_analysis": {
+        "privacy_protected": true,
+        "total_dp_clients": 5,
+        "avg_privacy_spent": 2.6999999999999997,
+        "max_privacy_spent": 2.6999999999999997,
+        "min_privacy_spent": 2.6999999999999997,
+        "avg_privacy_ratio": 0.9,
+        "clients_at_risk": 5,
+        "privacy_budget_exhausted": false
+      }
+    },
+    {
+      "round": 10,
+      "timestamp": "2026-03-25T21:47:57.195924",
+      "clients_participated": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "privacy_budgets": {
+        "1": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177924"
+        },
+        "2": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177947"
+        },
+        "3": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177954"
+        },
+        "4": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177961"
+        },
+        "5": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177968"
+        }
+      },
+      "privacy_analysis": {
+        "privacy_protected": true,
+        "total_dp_clients": 5,
+        "avg_privacy_spent": 2.9999999999999996,
+        "max_privacy_spent": 2.9999999999999996,
+        "min_privacy_spent": 2.9999999999999996,
+        "avg_privacy_ratio": 0.9999999999999998,
+        "clients_at_risk": 5,
+        "privacy_budget_exhausted": false
+      }
+    },
+    {
+      "round": 11,
+      "timestamp": "2026-03-25T21:50:09.207823",
+      "clients_participated": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "privacy_budgets": {
+        "1": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177924"
+        },
+        "2": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177947"
+        },
+        "3": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177954"
+        },
+        "4": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177961"
+        },
+        "5": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177968"
+        }
+      },
+      "privacy_analysis": {
+        "privacy_protected": false,
+        "total_dp_clients": 0,
+        "avg_privacy_spent": 0,
+        "max_privacy_spent": 0,
+        "min_privacy_spent": 0,
+        "avg_privacy_ratio": 0,
+        "clients_at_risk": 0,
+        "privacy_budget_exhausted": false
+      }
+    },
+    {
+      "round": 12,
+      "timestamp": "2026-03-25T21:52:30.093892",
+      "clients_participated": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "privacy_budgets": {
+        "1": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177924"
+        },
+        "2": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177947"
+        },
+        "3": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177954"
+        },
+        "4": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177961"
+        },
+        "5": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177968"
+        }
+      },
+      "privacy_analysis": {
+        "privacy_protected": false,
+        "total_dp_clients": 0,
+        "avg_privacy_spent": 0,
+        "max_privacy_spent": 0,
+        "min_privacy_spent": 0,
+        "avg_privacy_ratio": 0,
+        "clients_at_risk": 0,
+        "privacy_budget_exhausted": false
+      }
+    },
+    {
+      "round": 13,
+      "timestamp": "2026-03-25T21:54:47.806368",
+      "clients_participated": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "privacy_budgets": {
+        "1": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177924"
+        },
+        "2": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177947"
+        },
+        "3": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177954"
+        },
+        "4": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177961"
+        },
+        "5": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177968"
+        }
+      },
+      "privacy_analysis": {
+        "privacy_protected": false,
+        "total_dp_clients": 0,
+        "avg_privacy_spent": 0,
+        "max_privacy_spent": 0,
+        "min_privacy_spent": 0,
+        "avg_privacy_ratio": 0,
+        "clients_at_risk": 0,
+        "privacy_budget_exhausted": false
+      }
+    },
+    {
+      "round": 14,
+      "timestamp": "2026-03-25T21:57:55.925438",
+      "clients_participated": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "privacy_budgets": {
+        "1": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177924"
+        },
+        "2": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177947"
+        },
+        "3": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177954"
+        },
+        "4": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177961"
+        },
+        "5": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177968"
+        }
+      },
+      "privacy_analysis": {
+        "privacy_protected": false,
+        "total_dp_clients": 0,
+        "avg_privacy_spent": 0,
+        "max_privacy_spent": 0,
+        "min_privacy_spent": 0,
+        "avg_privacy_ratio": 0,
+        "clients_at_risk": 0,
+        "privacy_budget_exhausted": false
+      }
+    },
+    {
+      "round": 15,
+      "timestamp": "2026-03-25T22:00:07.175108",
+      "clients_participated": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "privacy_budgets": {
+        "1": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177924"
+        },
+        "2": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177947"
+        },
+        "3": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177954"
+        },
+        "4": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177961"
+        },
+        "5": {
+          "epsilon_spent": 2.9999999999999996,
+          "epsilon_remaining": 4.440892098500626e-16,
+          "privacy_ratio": 0.9999999999999999,
+          "last_updated": "2026-03-25T21:47:57.177968"
+        }
+      },
+      "privacy_analysis": {
+        "privacy_protected": false,
+        "total_dp_clients": 0,
+        "avg_privacy_spent": 0,
+        "max_privacy_spent": 0,
+        "min_privacy_spent": 0,
+        "avg_privacy_ratio": 0,
+        "clients_at_risk": 0,
+        "privacy_budget_exhausted": false
+      }
+    }
+  ],
+  "aggregation_statistics": [
+    {
+      "round_number": 1,
+      "num_clients": 5,
+      "total_samples": 5000,
+      "avg_samples_per_client": 1000.0,
+      "privacy_protected_clients": 5,
+      "timestamp": "2026-03-25T21:25:23.536314"
+    },
+    {
+      "round_number": 2,
+      "num_clients": 5,
+      "total_samples": 5000,
+      "avg_samples_per_client": 1000.0,
+      "privacy_protected_clients": 5,
+      "timestamp": "2026-03-25T21:27:26.174762"
+    },
+    {
+      "round_number": 3,
+      "num_clients": 5,
+      "total_samples": 5000,
+      "avg_samples_per_client": 1000.0,
+      "privacy_protected_clients": 5,
+      "timestamp": "2026-03-25T21:29:47.372690"
+    },
+    {
+      "round_number": 4,
+      "num_clients": 5,
+      "total_samples": 5000,
+      "avg_samples_per_client": 1000.0,
+      "privacy_protected_clients": 5,
+      "timestamp": "2026-03-25T21:32:43.404164"
+    },
+    {
+      "round_number": 5,
+      "num_clients": 5,
+      "total_samples": 5000,
+      "avg_samples_per_client": 1000.0,
+      "privacy_protected_clients": 5,
+      "timestamp": "2026-03-25T21:35:27.289330"
+    },
+    {
+      "round_number": 6,
+      "num_clients": 5,
+      "total_samples": 5000,
+      "avg_samples_per_client": 1000.0,
+      "privacy_protected_clients": 5,
+      "timestamp": "2026-03-25T21:38:12.338034"
+    },
+    {
+      "round_number": 7,
+      "num_clients": 5,
+      "total_samples": 5000,
+      "avg_samples_per_client": 1000.0,
+      "privacy_protected_clients": 5,
+      "timestamp": "2026-03-25T21:40:42.026093"
+    },
+    {
+      "round_number": 8,
+      "num_clients": 5,
+      "total_samples": 5000,
+      "avg_samples_per_client": 1000.0,
+      "privacy_protected_clients": 5,
+      "timestamp": "2026-03-25T21:43:14.013705"
+    },
+    {
+      "round_number": 9,
+      "num_clients": 5,
+      "total_samples": 5000,
+      "avg_samples_per_client": 1000.0,
+      "privacy_protected_clients": 5,
+      "timestamp": "2026-03-25T21:45:35.778907"
+    },
+    {
+      "round_number": 10,
+      "num_clients": 5,
+      "total_samples": 5000,
+      "avg_samples_per_client": 1000.0,
+      "privacy_protected_clients": 5,
+      "timestamp": "2026-03-25T21:47:57.195780"
+    },
+    {
+      "round_number": 11,
+      "num_clients": 5,
+      "total_samples": 5000,
+      "avg_samples_per_client": 1000.0,
+      "privacy_protected_clients": 5,
+      "timestamp": "2026-03-25T21:50:09.207794"
+    },
+    {
+      "round_number": 12,
+      "num_clients": 5,
+      "total_samples": 5000,
+      "avg_samples_per_client": 1000.0,
+      "privacy_protected_clients": 5,
+      "timestamp": "2026-03-25T21:52:30.093869"
+    },
+    {
+      "round_number": 13,
+      "num_clients": 5,
+      "total_samples": 5000,
+      "avg_samples_per_client": 1000.0,
+      "privacy_protected_clients": 5,
+      "timestamp": "2026-03-25T21:54:47.806341"
+    },
+    {
+      "round_number": 14,
+      "num_clients": 5,
+      "total_samples": 5000,
+      "avg_samples_per_client": 1000.0,
+      "privacy_protected_clients": 5,
+      "timestamp": "2026-03-25T21:57:55.925413"
+    },
+    {
+      "round_number": 15,
+      "num_clients": 5,
+      "total_samples": 5000,
+      "avg_samples_per_client": 1000.0,
+      "privacy_protected_clients": 5,
+      "timestamp": "2026-03-25T22:00:07.175088"
+    }
+  ],
+  "privacy_guarantee_summary": {
+    "privacy_applied": true,
+    "total_clients": 5,
+    "privacy_mechanism": "Differential Privacy (Gaussian Mechanism)",
+    "epsilon_range": {
+      "min": 2.9999999999999996,
+      "max": 2.9999999999999996,
+      "avg": 2.9999999999999996
+    },
+    "privacy_interpretation": "Moderate Privacy: Some protection against inference attacks"
+  }
+}

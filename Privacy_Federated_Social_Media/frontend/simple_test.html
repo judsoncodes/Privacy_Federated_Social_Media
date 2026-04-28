@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple API Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        button { padding: 10px 20px; margin: 10px; font-size: 16px; }
+        .result { margin: 10px 0; padding: 10px; border: 1px solid #ccc; }
+        .success { background-color: #d4edda; color: #155724; }
+        .error { background-color: #f8d7da; color: #721c24; }
+    </style>
+</head>
+<body>
+    <h1>API Connection Test</h1>
+    
+    <button onclick="testHealth()">Test Health</button>
+    <button onclick="testAuth()">Test Authentication</button>
+    <button onclick="testPredict()">Test Prediction</button>
+    <button onclick="testPrivacyTradeoff()">Test Privacy Trade-off</button>
+    
+    <div id="results"></div>
+
+    <script>
+        const API_BASE = "http://localhost:8002";
+        const API_KEY = "dev_key_api_user";
+        
+        function addResult(title, success, message) {
+            const resultsDiv = document.getElementById('results');
+            const resultDiv = document.createElement('div');
+            resultDiv.className = `result ${success ? 'success' : 'error'}`;
+            resultDiv.innerHTML = `<h3>${success ? '✅' : '❌'} ${title}</h3><p>${message}</p>`;
+            resultsDiv.appendChild(resultDiv);
+        }
+        
+        async function testHealth() {
+            try {
+                const response = await fetch(`${API_BASE}/health`);
+                const data = await response.json();
+                addResult('Health Check', true, `Status: ${data.status}, Model: ${data.model_loaded}`);
+            } catch (error) {
+                addResult('Health Check', false, `Error: ${error.message}`);
+            }
+        }
+        
+        async function testAuth() {
+            try {
+                const response = await fetch(`${API_BASE}/auth/info`, {
+                    headers: { 'Authorization': `Bearer ${API_KEY}` }
+                });
+                const data = await response.json();
+                addResult('Authentication', true, `Client: ${data.client_id}, Name: ${data.client_info.name}`);
+            } catch (error) {
+                addResult('Authentication', false, `Error: ${error.message}`);
+            }
+        }
+        
+        async function testPredict() {
+            try {
+                const response = await fetch(`${API_BASE}/predict`, {
+                    method: 'POST',
+                    headers: {
+                        'Authorization': `Bearer ${API_KEY}`,
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ text: "This is amazing!" })
+                });
+                const data = await response.json();
+                addResult('Prediction', true, `Sentiment: ${data.sentiment}, Confidence: ${(data.confidence * 100).toFixed(1)}%`);
+            } catch (error) {
+                addResult('Prediction', false, `Error: ${error.message}`);
+            }
+        }
+        
+        async function testPrivacyTradeoff() {
+            try {
+                const response = await fetch(`${API_BASE}/privacy-tradeoff`, {
+                    headers: { 'Authorization': `Bearer ${API_KEY}` }
+                });
+                const data = await response.json();
+                const epsilon = data.privacy_budget.epsilon;
+                const delta = data.privacy_budget.delta;
+                addResult('Privacy Trade-off', true, `ε = ${epsilon}, δ = ${delta}, Level: ${data.privacy_budget.privacy_level}`);
+            } catch (error) {
+                addResult('Privacy Trade-off', false, `Error: ${error.message}`);
+            }
+        }
+    </script>
+</body>
+</html>

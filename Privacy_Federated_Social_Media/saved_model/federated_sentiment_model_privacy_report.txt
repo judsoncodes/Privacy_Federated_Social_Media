@@ -1,0 +1,56 @@
+======================================================================
+FEDERATED LEARNING PRIVACY REPORT
+======================================================================
+Generated: 2026-03-25 22:00:07
+Training Rounds: 15
+Total Clients: 5
+
+PRIVACY GUARANTEE SUMMARY:
+  Mechanism: Differential Privacy (Gaussian Mechanism)
+  Average Epsilon: 3.000000
+  Privacy Level: Moderate Privacy: Some protection against inference attacks
+
+CLIENT PRIVACY STATUS:
+--------------------------------------------------
+  Client 1:
+    Epsilon Spent: 3.000000
+    Budget Used: 100.0%
+    Status: WARNING
+
+  Client 2:
+    Epsilon Spent: 3.000000
+    Budget Used: 100.0%
+    Status: WARNING
+
+  Client 3:
+    Epsilon Spent: 3.000000
+    Budget Used: 100.0%
+    Status: WARNING
+
+  Client 4:
+    Epsilon Spent: 3.000000
+    Budget Used: 100.0%
+    Status: WARNING
+
+  Client 5:
+    Epsilon Spent: 3.000000
+    Budget Used: 100.0%
+    Status: WARNING
+
+PRIVACY INTERPRETATION:
+------------------------------
+Differential Privacy provides mathematical guarantees that individual
+training samples cannot be distinguished with high probability.
+
+Key Points:
+• Lower epsilon values = stronger privacy protection
+• Noise is added to model updates, not raw data
+• Server never sees individual training samples
+• Privacy budget tracks cumulative privacy expenditure
+
+RECOMMENDATIONS:
+--------------------
+⚠️  Consider reducing epsilon for stronger privacy
+⚠️  5 clients are running low on privacy budget
+
+======================================================================

@@ -1,0 +1,272 @@
+{
+  "model_path": "saved_model/sentiment_csv_model.keras",
+  "training_completed": "2026-04-01T21:15:48.089807",
+  "total_rounds": 2,
+  "dp_mechanism": "DP-SGD with tensorflow-privacy",
+  "client_privacy_reports": {
+    "1": {
+      "actual_epsilon": 0.5026178010471204,
+      "actual_delta": "1e-5",
+      "noise_multiplier": 0.8,
+      "l2_norm_clip": 1.5,
+      "total_steps": 30,
+      "privacy_guarantee": "(0.503, 1e-5)-differential privacy",
+      "privacy_level": "Strong Privacy",
+      "dp_mechanism": "DP-SGD with tensorflow-privacy",
+      "last_updated": "2026-04-01T21:15:47.974235"
+    },
+    "2": {
+      "actual_epsilon": 0.5599999999999999,
+      "actual_delta": "1e-5",
+      "noise_multiplier": 0.8,
+      "l2_norm_clip": 1.5,
+      "total_steps": 42,
+      "privacy_guarantee": "(0.560, 1e-5)-differential privacy",
+      "privacy_level": "Strong Privacy",
+      "dp_mechanism": "DP-SGD with tensorflow-privacy",
+      "last_updated": "2026-04-01T21:15:47.974250"
+    },
+    "3": {
+      "actual_epsilon": 0.5026178010471204,
+      "actual_delta": "1e-5",
+      "noise_multiplier": 0.8,
+      "l2_norm_clip": 1.5,
+      "total_steps": 30,
+      "privacy_guarantee": "(0.503, 1e-5)-differential privacy",
+      "privacy_level": "Strong Privacy",
+      "dp_mechanism": "DP-SGD with tensorflow-privacy",
+      "last_updated": "2026-04-01T21:15:47.974255"
+    },
+    "4": {
+      "actual_epsilon": 0.5599999999999999,
+      "actual_delta": "1e-5",
+      "noise_multiplier": 0.8,
+      "l2_norm_clip": 1.5,
+      "total_steps": 42,
+      "privacy_guarantee": "(0.560, 1e-5)-differential privacy",
+      "privacy_level": "Strong Privacy",
+      "dp_mechanism": "DP-SGD with tensorflow-privacy",
+      "last_updated": "2026-04-01T21:15:47.974260"
+    },
+    "5": {
+      "actual_epsilon": 0.5026178010471204,
+      "actual_delta": "1e-5",
+      "noise_multiplier": 0.8,
+      "l2_norm_clip": 1.5,
+      "total_steps": 30,
+      "privacy_guarantee": "(0.503, 1e-5)-differential privacy",
+      "privacy_level": "Strong Privacy",
+      "dp_mechanism": "DP-SGD with tensorflow-privacy",
+      "last_updated": "2026-04-01T21:15:47.974264"
+    }
+  },
+  "privacy_audit_log": [
+    {
+      "round": 1,
+      "timestamp": "2026-04-01T21:15:20.442138",
+      "clients_participated": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "privacy_reports": {
+        "1": {
+          "actual_epsilon": 0.2513089005235602,
+          "actual_delta": "1e-5",
+          "noise_multiplier": 0.8,
+          "l2_norm_clip": 1.5,
+          "total_steps": 15,
+          "privacy_guarantee": "(0.251, 1e-5)-differential privacy",
+          "privacy_level": "Strong Privacy",
+          "dp_mechanism": "DP-SGD with tensorflow-privacy",
+          "last_updated": "2026-04-01T21:15:20.417643"
+        },
+        "2": {
+          "actual_epsilon": 0.27999999999999997,
+          "actual_delta": "1e-5",
+          "noise_multiplier": 0.8,
+          "l2_norm_clip": 1.5,
+          "total_steps": 21,
+          "privacy_guarantee": "(0.280, 1e-5)-differential privacy",
+          "privacy_level": "Strong Privacy",
+          "dp_mechanism": "DP-SGD with tensorflow-privacy",
+          "last_updated": "2026-04-01T21:15:20.417665"
+        },
+        "3": {
+          "actual_epsilon": 0.2513089005235602,
+          "actual_delta": "1e-5",
+          "noise_multiplier": 0.8,
+          "l2_norm_clip": 1.5,
+          "total_steps": 15,
+          "privacy_guarantee": "(0.251, 1e-5)-differential privacy",
+          "privacy_level": "Strong Privacy",
+          "dp_mechanism": "DP-SGD with tensorflow-privacy",
+          "last_updated": "2026-04-01T21:15:20.417674"
+        },
+        "4": {
+          "actual_epsilon": 0.27999999999999997,
+          "actual_delta": "1e-5",
+          "noise_multiplier": 0.8,
+          "l2_norm_clip": 1.5,
+          "total_steps": 21,
+          "privacy_guarantee": "(0.280, 1e-5)-differential privacy",
+          "privacy_level": "Strong Privacy",
+          "dp_mechanism": "DP-SGD with tensorflow-privacy",
+          "last_updated": "2026-04-01T21:15:20.417680"
+        },
+        "5": {
+          "actual_epsilon": 0.2513089005235602,
+          "actual_delta": "1e-5",
+          "noise_multiplier": 0.8,
+          "l2_norm_clip": 1.5,
+          "total_steps": 15,
+          "privacy_guarantee": "(0.251, 1e-5)-differential privacy",
+          "privacy_level": "Strong Privacy",
+          "dp_mechanism": "DP-SGD with tensorflow-privacy",
+          "last_updated": "2026-04-01T21:15:20.417685"
+        }
+      },
+      "privacy_analysis": {
+        "dp_protected": true,
+        "dp_mechanism": "DP-SGD with tensorflow-privacy",
+        "total_dp_clients": 5,
+        "avg_epsilon_spent": 0.26278534031413614,
+        "max_epsilon_spent": 0.27999999999999997,
+        "min_epsilon_spent": 0.2513089005235602,
+        "avg_noise_multiplier": 0.8,
+        "privacy_levels": [
+          "Strong Privacy",
+          "Strong Privacy",
+          "Strong Privacy",
+          "Strong Privacy",
+          "Strong Privacy"
+        ],
+        "overall_privacy_level": "Strong Privacy"
+      },
+      "dp_mechanism": "DP-SGD with tensorflow-privacy"
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-04-01T21:15:47.997514",
+      "clients_participated": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "privacy_reports": {
+        "1": {
+          "actual_epsilon": 0.5026178010471204,
+          "actual_delta": "1e-5",
+          "noise_multiplier": 0.8,
+          "l2_norm_clip": 1.5,
+          "total_steps": 30,
+          "privacy_guarantee": "(0.503, 1e-5)-differential privacy",
+          "privacy_level": "Strong Privacy",
+          "dp_mechanism": "DP-SGD with tensorflow-privacy",
+          "last_updated": "2026-04-01T21:15:47.974235"
+        },
+        "2": {
+          "actual_epsilon": 0.5599999999999999,
+          "actual_delta": "1e-5",
+          "noise_multiplier": 0.8,
+          "l2_norm_clip": 1.5,
+          "total_steps": 42,
+          "privacy_guarantee": "(0.560, 1e-5)-differential privacy",
+          "privacy_level": "Strong Privacy",
+          "dp_mechanism": "DP-SGD with tensorflow-privacy",
+          "last_updated": "2026-04-01T21:15:47.974250"
+        },
+        "3": {
+          "actual_epsilon": 0.5026178010471204,
+          "actual_delta": "1e-5",
+          "noise_multiplier": 0.8,
+          "l2_norm_clip": 1.5,
+          "total_steps": 30,
+          "privacy_guarantee": "(0.503, 1e-5)-differential privacy",
+          "privacy_level": "Strong Privacy",
+          "dp_mechanism": "DP-SGD with tensorflow-privacy",
+          "last_updated": "2026-04-01T21:15:47.974255"
+        },
+        "4": {
+          "actual_epsilon": 0.5599999999999999,
+          "actual_delta": "1e-5",
+          "noise_multiplier": 0.8,
+          "l2_norm_clip": 1.5,
+          "total_steps": 42,
+          "privacy_guarantee": "(0.560, 1e-5)-differential privacy",
+          "privacy_level": "Strong Privacy",
+          "dp_mechanism": "DP-SGD with tensorflow-privacy",
+          "last_updated": "2026-04-01T21:15:47.974260"
+        },
+        "5": {
+          "actual_epsilon": 0.5026178010471204,
+          "actual_delta": "1e-5",
+          "noise_multiplier": 0.8,
+          "l2_norm_clip": 1.5,
+          "total_steps": 30,
+          "privacy_guarantee": "(0.503, 1e-5)-differential privacy",
+          "privacy_level": "Strong Privacy",
+          "dp_mechanism": "DP-SGD with tensorflow-privacy",
+          "last_updated": "2026-04-01T21:15:47.974264"
+        }
+      },
+      "privacy_analysis": {
+        "dp_protected": true,
+        "dp_mechanism": "DP-SGD with tensorflow-privacy",
+        "total_dp_clients": 5,
+        "avg_epsilon_spent": 0.5255706806282723,
+        "max_epsilon_spent": 0.5599999999999999,
+        "min_epsilon_spent": 0.5026178010471204,
+        "avg_noise_multiplier": 0.8,
+        "privacy_levels": [
+          "Strong Privacy",
+          "Strong Privacy",
+          "Strong Privacy",
+          "Strong Privacy",
+          "Strong Privacy"
+        ],
+        "overall_privacy_level": "Strong Privacy"
+      },
+      "dp_mechanism": "DP-SGD with tensorflow-privacy"
+    }
+  ],
+  "aggregation_statistics": [
+    {
+      "round_number": 1,
+      "num_clients": 5,
+      "total_samples": 1053,
+      "avg_samples_per_client": 210.6,
+      "dp_protected_clients": 5,
+      "timestamp": "2026-04-01T21:15:20.441998"
+    },
+    {
+      "round_number": 2,
+      "num_clients": 5,
+      "total_samples": 1053,
+      "avg_samples_per_client": 210.6,
+      "dp_protected_clients": 5,
+      "timestamp": "2026-04-01T21:15:47.997372"
+    }
+  ],
+  "privacy_guarantee_summary": {
+    "dp_applied": true,
+    "total_clients": 5,
+    "dp_mechanism": "DP-SGD with tensorflow-privacy",
+    "epsilon_statistics": {
+      "min": 0.5026178010471204,
+      "max": 0.5599999999999999,
+      "avg": 0.5255706806282723
+    },
+    "noise_multiplier_statistics": {
+      "min": 0.8,
+      "max": 0.8,
+      "avg": 0.8
+    },
+    "overall_privacy_level": "Strong Privacy",
+    "privacy_interpretation": "Strong Privacy: DP-SGD provides excellent protection against inference attacks"
+  }
+}

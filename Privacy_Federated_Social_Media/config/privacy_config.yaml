@@ -1,0 +1,31 @@
+privacy:
+  epsilon: 2.0
+  delta: 1e-5
+  clip_norm: 1.5
+  noise_mechanism: 'gaussian'
+  enabled: true
+  accounting_method: 'rdp'
+  noise_multiplier: 0.8
+  clip_method: "per_layer"
+
+training:
+  rounds: 10          # Reduced from 20 for faster training
+  local_epochs: 2     # Reduced from 4 for speed
+  batch_size: 32      # Increased from 16 for faster processing
+  learning_rate: 0.001 # Slightly increased for faster convergence
+  lr_decay: 0.95
+
+model:
+  vocab_size: 5000
+  max_length: 80        # UPDATED: Increased from 50 to match your processor
+  embedding_dim: 256
+  lstm_units: 128
+  dropout_rate: 0.2
+  num_classes: 3        # NEW: Support for 3-class classification
+
+evaluation:
+  eval_frequency: 2
+  save_checkpoints: true
+  privacy_reports: true
+  detailed_metrics: true
+  generate_plots: true

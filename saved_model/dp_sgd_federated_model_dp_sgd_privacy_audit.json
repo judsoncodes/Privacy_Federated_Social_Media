@@ -1,0 +1,12 @@
+{
+  "model_path": "saved_model/dp_sgd_federated_model.keras",
+  "training_completed": "2026-03-28T12:52:50.582573",
+  "total_rounds": 0,
+  "dp_mechanism": "DP-SGD with tensorflow-privacy",
+  "client_privacy_reports": {},
+  "privacy_audit_log": [],
+  "aggregation_statistics": [],
+  "privacy_guarantee_summary": {
+    "dp_applied": false
+  }
+}

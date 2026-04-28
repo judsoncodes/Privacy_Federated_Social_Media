@@ -1,0 +1,39 @@
+======================================================================
+FEDERATED LEARNING WITH DP-SGD PRIVACY REPORT
+======================================================================
+Generated: 2026-04-01 21:20:16
+Training Rounds: 3
+Total Clients: 2
+
+DP-SGD PRIVACY GUARANTEE SUMMARY:
+  Mechanism: DP-SGD with tensorflow-privacy
+  Average Epsilon: 1.454
+  Privacy Level: Moderate Privacy
+
+CLIENT DP-SGD PRIVACY STATUS:
+--------------------------------------------------
+  Client 1:
+    Actual Epsilon: 1.437
+    Privacy Level: Moderate Privacy
+    Noise Multiplier: 0.800
+    Training Steps: 150
+
+  Client 2:
+    Actual Epsilon: 1.471
+    Privacy Level: Moderate Privacy
+    Noise Multiplier: 0.800
+    Training Steps: 165
+
+DP-SGD PRIVACY INTERPRETATION:
+-----------------------------------
+DP-SGD provides mathematically rigorous differential privacy by:
+• Adding calibrated noise during each gradient step
+• Clipping per-sample gradients to bound sensitivity
+• Using proper RDP privacy accounting
+• Ensuring (ε, δ)-differential privacy guarantees
+
+RECOMMENDATIONS:
+--------------------
+✅ DP-SGD privacy parameters are well-configured
+
+======================================================================
